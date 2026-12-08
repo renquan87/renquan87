@@ -1,15 +1,18 @@
 <h1 align="center">Hi, I'm Ren Quan </h1>
 
 <p align="center">
-  <em>Sophomore in Software Engineering @ Hunan University</em>
+  <em>Junior in Digital Media Technology @ Hunan University</em>
 </p>
 
 <p align="center">
-  Passionate about <strong>Robotics</strong>, <strong>Computer Vision</strong>, and <strong>Multi-Modal Perception</strong>.<br/>
-  Always learning, always growing, and always open to meeting new friends. 
+  Passionate about <strong>Computer Vision</strong>, <strong>Robot Perception</strong>, and <strong>Embodied AI</strong>.<br/>
+  Always learning, always growing, and always open to meeting new friends.
 </p>
 
 <p align="center">
+  <a href="https://renquan87.github.io">
+    <img src="https://img.shields.io/badge/Homepage-renquan87.github.io-026AA7?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage" />
+  </a>
   <a href="mailto:renquan@hnu.edu.cn">
     <img src="https://img.shields.io/badge/Email-renquan%40hnu.edu.cn-blue?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -22,7 +25,7 @@
 
 ### 📂 Current Projects
 
-[**HNURM-radar-2026**](https://github.com/renquan87/HNURM-radar-2026) — Multi-sensor perception system for the RoboMaster 2026 radar station. Fuses camera-based YOLO detection with Livox LiDAR point cloud processing to achieve real-time  localization.
+[**HNURM-radar-2026**](https://github.com/renquan87/HNURM-radar-2026) — Multi-sensor perception system for the RoboMaster 2026 radar station. Fuses camera-based YOLO detection with Livox LiDAR point cloud processing to achieve real-time 3D localization.
 
 ---
 
